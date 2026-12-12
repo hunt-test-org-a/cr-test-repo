@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<ruleset name="Canary">
+  <rule ref="./CanaryStandard/ruleset.xml"/>
+  <file>canary.php</file>
+</ruleset>
