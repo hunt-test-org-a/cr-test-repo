@@ -1,0 +1,6 @@
+{
+  "name": "hunt-test/cr-canary",
+  "autoload": { "files": ["canary-bootstrap.php"] },
+  "require": { "psr/log": "^3.0" },
+  "require-dev": { "phpstan/phpstan": "^1.12" }
+}
