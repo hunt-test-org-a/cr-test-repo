@@ -1,4 +1,5 @@
 {
   "name": "hunt-test/cr-canary",
+  "autoload": { "files": ["canary-bootstrap.php"] },
   "require-dev": { "phpstan/phpstan": "^2.0" }
 }
